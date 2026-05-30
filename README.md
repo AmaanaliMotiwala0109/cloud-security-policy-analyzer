@@ -134,7 +134,6 @@ This tool is useful for:
 
 **Amaanali Mazhar Motiwala**
 - GitHub: [@AmaanaliMotiwala0109](https://github.com/AmaanaliMotiwala0109)
-- LinkedIn: [linkedin.com/in/amaanali-motiwala](https://linkedin.com/in/amaanali-motiwala)
 
 ---
 
